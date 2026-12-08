@@ -1,0 +1,26 @@
+{
+  "compilerOptions": {
+    "target": "ES2020",
+    "module": "None",
+    "moduleResolution": "Classic",
+    "rootDir": ".",
+    "outDir": "dist",
+    "strict": false,
+    "noImplicitAny": false,
+    "esModuleInterop": false,
+    "skipLibCheck": true,
+    "noEmitOnError": true,
+    "noCheck": true,
+    "lib": [
+      "ES2020",
+      "DOM"
+    ],
+    "types": []
+  },
+  "include": [
+    "*.ts"
+  ],
+  "exclude": [
+    "dist"
+  ]
+}
